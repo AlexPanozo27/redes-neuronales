@@ -143,6 +143,8 @@ $ z = w_1 x_1 + w_2 x_2 + w_3 x_3 + b $
 
 Supongamos que hoy hay bastante sol ($x_1 = 0.8$), tienes media tarde libre ($x_2 = 0.5$) y estás un poco cansado ($x_3 = 0.3$).
 
+#figure(image("imagenes/25-salgo-a-correr.jpg", width: 100%), caption: [Tres entradas, tres pesos, una decisión.])
+
 *Paso 1. Multiplicar cada entrada por su peso.*
 
 $ w_1 x_1 = 1.5 times 0.8 = 1.2 quad quad w_2 x_2 = 2 times 0.5 = 1.0 quad quad w_3 x_3 = -2 times 0.3 = -0.6 $
@@ -299,6 +301,8 @@ La red neuronal vale la pena cuando el patrón existe, pero no se puede escribir
 
 #cap1-qr(bytes(```svg <svg xmlns="http://www.w3.org/2000/svg" width="490" height="490" class="segno"><path transform="scale(10)" class="qrline" stroke="#0a2540" d="M4 4.5h7m1 0h1m2 0h1m1 0h1m4 0h2m3 0h1m2 0h1m2 0h1m4 0h7m-41 1h1m5 0h1m1 0h2m1 0h1m1 0h3m1 0h2m2 0h2m2 0h2m1 0h1m1 0h1m1 0h1m1 0h1m5 0h1m-41 1h1m1 0h3m1 0h1m7 0h2m1 0h1m1 0h3m1 0h3m2 0h1m3 0h1m1 0h1m1 0h3m1 0h1m-41 1h1m1 0h3m1 0h1m9 0h4m1 0h1m1 0h2m2 0h2m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-41 1h1m1 0h3m1 0h1m2 0h2m2 0h1m2 0h1m2 0h1m8 0h1m2 0h1m2 0h1m1 0h3m1 0h1m-41 1h1m5 0h1m6 0h3m2 0h1m2 0h1m8 0h1m3 0h1m5 0h1m-41 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-32 1h6m2 0h1m2 0h3m3 0h2m3 0h1m-31 1h1m4 0h4m1 0h1m3 0h2m1 0h1m1 0h2m3 0h3m1 0h1m3 0h1m5 0h2m-41 1h5m2 0h1m1 0h1m2 0h3m3 0h1m3 0h3m1 0h2m1 0h3m3 0h2m2 0h1m-37 1h1m1 0h2m4 0h4m1 0h1m2 0h1m3 0h1m2 0h2m1 0h1m2 0h2m1 0h1m-36 1h3m1 0h1m3 0h5m2 0h2m1 0h1m1 0h1m2 0h2m1 0h1m3 0h6m1 0h1m1 0h1m-37 1h1m1 0h2m2 0h2m1 0h1m2 0h1m2 0h3m1 0h1m1 0h1m2 0h1m4 0h3m4 0h1m-39 1h1m1 0h1m1 0h1m4 0h1m1 0h1m1 0h1m3 0h1m1 0h1m1 0h1m7 0h1m1 0h1m1 0h4m2 0h1m-40 1h2m1 0h3m1 0h1m1 0h1m1 0h4m1 0h2m3 0h3m2 0h5m1 0h1m1 0h4m-35 1h1m3 0h2m2 0h1m1 0h3m3 0h2m1 0h1m4 0h1m2 0h1m1 0h1m4 0h1m-37 1h2m1 0h3m6 0h1m1 0h2m4 0h2m1 0h3m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m-41 1h1m1 0h2m4 0h1m1 0h1m4 0h4m2 0h3m3 0h1m1 0h9m1 0h2m-39 1h2m2 0h1m1 0h1m2 0h1m2 0h1m1 0h1m4 0h3m1 0h4m2 0h2m1 0h3m1 0h3m-41 1h1m1 0h1m1 0h2m2 0h4m3 0h1m2 0h1m1 0h4m2 0h2m1 0h2m1 0h1m3 0h2m2 0h1m-41 1h1m1 0h1m3 0h1m4 0h2m1 0h3m1 0h2m3 0h2m2 0h2m2 0h1m3 0h1m1 0h3m-39 1h1m1 0h2m2 0h1m3 0h1m4 0h4m2 0h4m1 0h1m1 0h3m3 0h4m-39 1h1m2 0h1m2 0h2m1 0h2m1 0h2m2 0h4m1 0h2m2 0h4m3 0h1m1 0h2m-36 1h1m1 0h3m6 0h1m4 0h1m3 0h1m1 0h3m2 0h2m1 0h1m1 0h1m1 0h2m1 0h1m2 0h1m-39 1h1m2 0h3m1 0h3m3 0h3m1 0h1m2 0h3m6 0h2m1 0h2m1 0h1m-36 1h3m5 0h1m1 0h1m1 0h1m2 0h3m1 0h3m3 0h5m2 0h4m2 0h1m-41 1h1m2 0h1m2 0h2m2 0h2m2 0h2m1 0h2m1 0h3m1 0h1m1 0h2m2 0h1m1 0h1m1 0h1m-35 1h4m1 0h1m3 0h1m1 0h1m1 0h3m1 0h1m1 0h1m3 0h2m1 0h1m1 0h1m2 0h1m1 0h1m2 0h3m-39 1h1m2 0h2m1 0h2m1 0h1m1 0h1m2 0h2m1 0h1m1 0h1m2 0h2m1 0h2m2 0h1m1 0h1m1 0h1m3 0h3m-40 1h2m1 0h1m1 0h1m1 0h1m1 0h1m5 0h8m1 0h2m2 0h3m4 0h4m1 0h1m-41 1h3m3 0h1m5 0h2m1 0h1m3 0h2m1 0h2m1 0h1m2 0h1m2 0h3m3 0h1m2 0h1m-41 1h1m3 0h2m1 0h1m2 0h5m1 0h2m1 0h1m2 0h1m1 0h1m2 0h2m5 0h4m1 0h1m-40 1h1m1 0h5m1 0h1m1 0h8m1 0h1m2 0h1m1 0h3m1 0h2m2 0h5m1 0h1m1 0h1m-33 1h1m3 0h1m7 0h1m2 0h1m1 0h4m1 0h1m1 0h1m3 0h4m-40 1h7m1 0h1m1 0h1m1 0h4m2 0h1m2 0h2m2 0h4m1 0h3m1 0h1m1 0h2m1 0h1m-40 1h1m5 0h1m2 0h4m1 0h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h1m3 0h2m3 0h2m1 0h2m-41 1h1m1 0h3m1 0h1m6 0h6m1 0h2m1 0h1m1 0h1m1 0h10m-37 1h1m1 0h3m1 0h1m4 0h2m1 0h2m1 0h3m2 0h2m1 0h1m1 0h1m3 0h1m3 0h1m1 0h4m-41 1h1m1 0h3m1 0h1m3 0h1m1 0h1m2 0h1m4 0h1m4 0h4m4 0h5m1 0h1m-40 1h1m5 0h1m1 0h3m2 0h1m4 0h1m1 0h1m6 0h1m3 0h1m4 0h3m1 0h1m-41 1h7m5 0h2m5 0h1m1 0h1m3 0h2m1 0h2m1 0h1m1 0h1m1 0h2m1 0h1"/></svg>```.text), "alexpanozo27.github.io/redes-neuronales/c2/algoritmos", [Laboratorio 10.3: diez casos de la vida real; en cada uno, decide si usarías un algoritmo clásico o una red neuronal.], disponible: true)
 
+#figure(image("imagenes/31-cuando-no-usar.jpg", width: 85%), caption: [No todo problema necesita una red neuronal.])
+
 == 10.4 Fases de un proyecto de red neuronal
 
 === Más que entrenar una red
@@ -390,6 +394,8 @@ Aunque las presentamos en orden, las fases no se recorren una sola vez. La evalu
 
 #cap1-qr(bytes(```svg <svg xmlns="http://www.w3.org/2000/svg" width="450" height="450" class="segno"><path transform="scale(10)" class="qrline" stroke="#0a2540" d="M4 4.5h7m2 0h1m1 0h1m1 0h2m3 0h4m2 0h1m1 0h3m1 0h7m-37 1h1m5 0h1m4 0h1m5 0h1m7 0h1m2 0h1m1 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h2m4 0h2m2 0h3m1 0h1m1 0h1m3 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h3m1 0h1m7 0h4m1 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h2m2 0h1m2 0h4m1 0h2m1 0h3m2 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m1 0h2m3 0h3m2 0h1m2 0h1m2 0h3m1 0h1m1 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-27 1h1m2 0h1m1 0h1m1 0h1m2 0h3m3 0h1m-26 1h1m2 0h1m1 0h1m1 0h1m1 0h1m2 0h1m1 0h2m2 0h1m1 0h1m2 0h1m2 0h1m1 0h1m1 0h2m1 0h1m-35 1h1m2 0h2m2 0h1m2 0h1m3 0h2m1 0h1m1 0h1m1 0h1m1 0h1m3 0h3m1 0h3m-31 1h1m1 0h3m2 0h3m5 0h1m1 0h1m2 0h7m1 0h2m1 0h2m-36 1h4m1 0h1m1 0h1m1 0h2m1 0h1m1 0h5m2 0h1m1 0h2m1 0h1m2 0h1m4 0h1m1 0h1m-35 1h1m2 0h4m1 0h1m1 0h1m1 0h1m1 0h2m2 0h3m6 0h3m1 0h3m-33 1h1m1 0h1m3 0h5m1 0h1m1 0h4m2 0h1m2 0h2m1 0h1m2 0h1m1 0h1m-29 1h1m1 0h2m1 0h1m1 0h2m3 0h1m2 0h4m2 0h1m1 0h1m1 0h1m1 0h2m-35 1h3m2 0h1m4 0h2m1 0h1m1 0h2m1 0h2m1 0h4m1 0h1m1 0h4m2 0h3m-36 1h4m1 0h1m3 0h2m3 0h1m2 0h1m5 0h1m5 0h1m2 0h3m-34 1h1m5 0h1m1 0h2m2 0h1m3 0h1m4 0h2m2 0h3m1 0h4m-35 1h5m1 0h2m2 0h4m2 0h3m2 0h8m2 0h2m-33 1h2m1 0h1m3 0h3m4 0h1m1 0h4m1 0h2m6 0h1m1 0h2m1 0h1m-34 1h2m1 0h1m1 0h3m4 0h1m1 0h1m1 0h3m1 0h2m4 0h1m1 0h2m2 0h2m-35 1h1m4 0h1m2 0h2m3 0h1m1 0h1m3 0h1m1 0h1m1 0h1m1 0h3m4 0h3m-34 1h1m4 0h3m2 0h1m1 0h1m3 0h3m3 0h3m1 0h3m-29 1h1m1 0h3m2 0h2m2 0h3m1 0h1m3 0h5m1 0h1m1 0h4m2 0h2m-35 1h4m1 0h1m2 0h1m2 0h2m2 0h1m1 0h2m1 0h2m4 0h1m2 0h2m1 0h3m-36 1h1m1 0h3m4 0h1m1 0h1m6 0h4m1 0h1m1 0h4m3 0h1m-31 1h1m1 0h1m1 0h4m3 0h2m1 0h1m2 0h2m2 0h1m3 0h1m1 0h1m1 0h2m-31 1h4m5 0h1m2 0h3m1 0h1m2 0h3m2 0h1m3 0h5m-35 1h2m1 0h2m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h2m1 0h5m2 0h6m1 0h1m-27 1h2m2 0h1m3 0h1m1 0h4m1 0h1m1 0h4m3 0h2m-34 1h7m2 0h1m1 0h1m3 0h1m1 0h4m2 0h1m2 0h1m1 0h1m1 0h1m1 0h3m-35 1h1m5 0h1m3 0h2m1 0h7m2 0h3m3 0h1m3 0h1m1 0h1m-35 1h1m1 0h3m1 0h1m1 0h1m2 0h4m4 0h1m2 0h2m4 0h7m1 0h1m-37 1h1m1 0h3m1 0h1m2 0h1m2 0h1m2 0h2m2 0h2m2 0h1m1 0h3m2 0h2m2 0h2m-36 1h1m1 0h3m1 0h1m7 0h1m1 0h1m1 0h1m1 0h5m1 0h1m1 0h1m1 0h2m1 0h1m1 0h1m-36 1h1m5 0h1m1 0h1m2 0h1m3 0h2m1 0h1m2 0h1m1 0h2m1 0h2m4 0h1m1 0h2m-36 1h7m2 0h1m1 0h5m3 0h4m6 0h1m1 0h2m1 0h3"/></svg>```.text), "alexpanozo27.github.io/redes-neuronales/c2/fases", [Laboratorio 10.4: ordena las ocho fases de la app que detecta el tizón y mira qué pasa en cada una.], disponible: true)
 
+#figure(image("imagenes/32-proyecto-en-campo.jpg", width: 85%), caption: [Un proyecto termina cuando funciona en el mundo real.])
+
 === Preguntas de repaso de la sección 10
 
 + ¿Qué parte de la neurona biológica se convirtió en el peso de la neurona artificial? ¿Por qué es la parte más importante para aprender?
@@ -426,6 +432,8 @@ En esta sección vamos a recorrer cinco áreas donde eso ya ocurre y, al final, 
 
 Los atacantes cambian de táctica todo el tiempo, y por eso las reglas fijas envejecen rápido. Una regla que bloquea una dirección sospechosa deja de servir cuando el atacante usa otra. Las redes neuronales permiten un enfoque distinto: en lugar de describir cada ataque, aprenden cómo es el comportamiento normal y avisan cuando algo se aparta de él. A esto se le llama *detección de anomalías* (Chandola et al., 2009).
 
+#figure(image("imagenes/27-seguridad-informatica.jpg", width: 100%), caption: [Una red que vigila los accesos sospechosos.])
+
 Así funcionan muchos sistemas de detección de intrusos, que vigilan el tráfico de una red y alertan ante patrones extraños, como miles de intentos de inicio de sesión en pocos minutos. También se usan redes para reconocer correos de _phishing_, esos mensajes que imitan a un banco para robar contraseñas, y para clasificar archivos como posibles programas maliciosos. En todos los casos la red ayuda a filtrar; la decisión de bloquear o investigar sigue en manos de una persona.
 
 === Operación de servidores y centros de datos
@@ -455,6 +463,8 @@ Detrás de cada uno de estos ejemplos hay mucho trabajo de ingeniería que no ap
 === Caso guiado: una alarma para el sistema de inscripciones
 
 Imagina que trabajas en el área de sistemas de una universidad. Durante las semanas de inscripción, el servidor recibe picos enormes de tráfico, y el año pasado una falla pasó horas sin que nadie la notara. Se decide usar una red neuronal para vigilarlo.
+
+#figure(image("imagenes/28-inscripciones.jpg", width: 100%), caption: [La alarma que se enciende antes de que el sistema caiga.])
 
 *Paso 1. Aprender lo normal.* Se entrena una red con los registros de varias semanas de funcionamiento normal. La red aprende a predecir cuántas peticiones por minuto deberían llegar a cada hora: pocas de madrugada, muchas a media mañana, un segundo pico por la tarde.
 
