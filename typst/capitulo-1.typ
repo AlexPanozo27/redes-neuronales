@@ -39,6 +39,8 @@
       #text(font: "Linux Biolinum", size: 30pt, weight: "bold", fill: rgb("#0A2540"))[El Mundo de los Datos \ y la Inteligencia Artificial]
       #v(1.5em)
       #line(length: 20%, stroke: 2pt + rgb("#1D4ED8"))
+      #v(2em)
+      #image("imagenes/01-portada-cap1.jpg", height: 45%)
     ]
   ]
 
@@ -122,6 +124,8 @@
     Fíjate en un detalle importante: la definición habla de *tareas*, no de *mentes*. Una calculadora multiplica mejor que cualquier persona y nadie dice que «piensa». La IA trata de ampliar ese tipo de capacidades a tareas mucho más difíciles, como entender una frase o reconocer un rostro. Si una máquina que hace eso «piensa» de verdad es otra pregunta, mucho más profunda, que veremos en la sección 2.1.
   ]
 
+  #figure(image("imagenes/29-que-es-inteligencia.jpg", width: 85%), caption: [¿Qué es, en realidad, ser inteligente?])
+
   = 1. Los orígenes de una idea
 
   == 1.1 Nacimiento de la Inteligencia Artificial
@@ -130,6 +134,8 @@
     === Un sueño muy antiguo
 
     Mucho antes de que existieran las computadoras, las personas ya imaginaban máquinas capaces de pensar. En la mitología griega, el dios herrero Hefesto fabricaba sirvientes de metal que se movían solos, y el gigante de bronce Talos vigilaba la isla de Creta. Durante siglos, artesanos de distintas culturas construyeron _autómatas_: muñecos mecánicos que escribían, tocaban instrumentos o parecían jugar ajedrez. Eran mecanismos de relojería muy ingeniosos, pero no decidían nada por sí mismos: repetían siempre los mismos movimientos.
+
+    #figure(image("imagenes/12-sueno-antiguo.jpg", width: 100%), caption: [El sueño de máquinas que piensan es milenario: de Talos a los autómatas.])
 
     El salto importante no vino de los mecanismos, sino de una pregunta filosófica: *¿se puede reducir el razonamiento a reglas?*
 
@@ -140,6 +146,8 @@
     === Las piezas que hicieron falta
 
     Para que ese sueño se volviera técnica hicieron falta tres piezas, que llegaron a lo largo de casi cien años.
+
+    #figure(image("imagenes/13-logica-booleana.jpg", width: 100%), caption: [De la lógica de Boole a los chips de hoy.])
 
     *Primera pieza: la lógica convertida en matemática.* En 1854, el matemático inglés George Boole publicó _Las leyes del pensamiento_, donde mostró que las ideas de «verdadero» y «falso» pueden manejarse con operaciones tan simples como la suma y la multiplicación. Por ejemplo, la frase «llueve Y hace frío» solo es verdadera si las dos partes son verdaderas; la frase «llueve O hace frío» es verdadera si al menos una lo es. Boole representó lo verdadero con un 1 y lo falso con un 0, y con eso convirtió el razonamiento en cálculo.
 
@@ -160,6 +168,8 @@
     === La pregunta de Turing
 
     En 1950, Turing publicó un artículo titulado «Computing Machinery and Intelligence» («Maquinaria computacional e inteligencia») que comienza con una frase directa: «Propongo considerar la pregunta: ¿pueden pensar las máquinas?».
+
+    #figure(image("imagenes/03-turing.jpg", width: 100%), caption: [¿Persona o máquina? El juego de la imitación.])
 
     Turing sabía que la palabra «pensar» es muy difícil de definir: cada persona la entiende a su manera y la discusión podía no terminar nunca. Así que propuso cambiar la pregunta por un experimento concreto, que él llamó el _juego de la imitación_ y que hoy conocemos como *test de Turing*.
 
@@ -220,6 +230,8 @@
 
     A mediados de los años 50 ya existían las primeras computadoras electrónicas, enormes máquinas que ocupaban habitaciones enteras. Un grupo de jóvenes investigadores pensó que había llegado el momento de usarlas para algo más ambicioso que calcular.
 
+    #figure(image("imagenes/14-dartmouth-1956.jpg", width: 100%), caption: [El verano en que la IA recibió su nombre.])
+
     En 1955, John McCarthy, Marvin Minsky, Nathaniel Rochester y Claude Shannon redactaron una propuesta para organizar un taller de verano en el Dartmouth College, en Estados Unidos. En ella afirmaban que «cada aspecto del aprendizaje o cualquier otra característica de la inteligencia puede, en principio, describirse con tanta precisión que se puede construir una máquina que lo simule». Proponían estudiar cómo hacer que las máquinas usen el lenguaje, formen conceptos, resuelvan problemas «hasta ahora reservados a los humanos» y se mejoren a sí mismas.
 
     En ese documento apareció por primera vez la expresión *inteligencia artificial*, elegida por McCarthy. Por eso se considera a 1956, el año en que se realizó el taller, el año de nacimiento oficial de la disciplina, y a McCarthy, el padre de su nombre. Los organizadores eran tan optimistas que creían que un grupo de científicos podría lograr «un avance significativo» en esos problemas en un solo verano. Hoy sabemos que les llevaría décadas.
@@ -261,6 +273,8 @@
     === Los años del optimismo (1956-1974)
 
     Tras Dartmouth, los primeros resultados fueron tan llamativos que muchos creyeron que una máquina tan inteligente como un humano llegaría en una o dos décadas. Herbert Simon llegó a predecir en 1965 que en veinte años las máquinas podrían hacer «cualquier trabajo que pueda hacer un hombre».
+
+    #figure(image("imagenes/15-perceptron-1958.jpg", width: 100%), caption: [El perceptrón: la primera red que aprende.])
 
     *1958, el perceptrón: la primera red que aprende.* El psicólogo estadounidense Frank Rosenblatt tomó la neurona de McCulloch y Pitts y le añadió lo que le faltaba: la capacidad de aprender. Su idea fue dar a cada conexión un *peso*, es decir, un número que indica cuánta importancia tiene esa entrada. Una entrada con peso alto influye mucho en la decisión; una con peso bajo, poco.
 
@@ -307,6 +321,8 @@
 
     Las promesas no se cumplieron. Los programas que funcionaban bien en ejemplos pequeños de laboratorio fracasaban ante problemas reales, que tienen millones de posibilidades. Las computadoras eran lentas y la memoria escasísima. Un ejemplo famoso fue la traducción automática: en plena Guerra Fría, Estados Unidos invirtió mucho dinero en traducir textos del ruso al inglés, pero los resultados eran tan pobres que en 1966 un informe oficial (el informe ALPAC) recomendó dejar de financiarla.
 
+    #figure(image("imagenes/04-inviernos-ia.jpg", width: 100%), caption: [Los inviernos de la IA: el frío antes del brote.])
+
     En 1973, el informe Lighthill, encargado por el gobierno británico, concluyó que la IA no había cumplido sus grandes objetivos. El financiamiento se redujo drásticamente en Reino Unido y en Estados Unidos, y la IA entró en su primer invierno.
 
     === El auge de los sistemas expertos (1980-1987)
@@ -342,6 +358,8 @@
 
     A partir de los años 90, la IA dejó de intentar imitar la mente humana en general y se concentró en problemas concretos, medibles, donde podía demostrar resultados. Los juegos fueron el escaparate perfecto.
 
+    #figure(image("imagenes/17-maquinas-campeones.jpg", width: 100%), caption: [Ajedrez y Go: los juegos como escaparate de la IA.])
+
     - *1997, Deep Blue.* La computadora de IBM derrotó al campeón mundial de ajedrez Garry Kasparov en una partida a seis juegos. Deep Blue no «entendía» el ajedrez como un humano: evaluaba alrededor de doscientos millones de posiciones por segundo usando reglas diseñadas por expertos. Lo veremos en detalle en la sección 3.1.
     - *2011, Watson.* Otro sistema de IBM ganó el concurso televisivo de preguntas _Jeopardy!_ frente a sus mejores campeones humanos, lo que exigía entender preguntas formuladas con juegos de palabras (sección 3.2).
     - *2016, AlphaGo.* El programa de la empresa DeepMind venció 4 a 1 a Lee Sedol, uno de los mejores jugadores del mundo de Go, un juego de tablero oriental con más posiciones posibles que átomos en el universo observable. Era imposible ganar revisando todas las jugadas, como hacía Deep Blue. AlphaGo usó redes neuronales que aprendieron, primero de partidas humanas y luego jugando millones de partidas contra sí mismo, a «intuir» qué jugadas eran prometedoras. En la segunda partida hizo una jugada, la famosa «jugada 37», que los comentaristas creyeron un error y que resultó brillante.
@@ -351,6 +369,8 @@
     === La revolución del aprendizaje profundo (2012-2017)
 
     En 2012 ocurrió el cambio que explica casi todo lo que vemos hoy. Existía una competencia anual llamada ImageNet, donde los programas debían reconocer a qué categoría (perro, auto, volcán, taza…) pertenecían más de un millón de fotografías divididas en mil categorías. Los mejores métodos de entonces se equivocaban en una de cada cuatro imágenes aproximadamente.
+
+    #figure(image("imagenes/18-imagenet-2012.jpg", width: 100%), caption: [Millones de fotos para aprender a ver.])
 
     Ese año, una red neuronal profunda llamada *AlexNet*, creada por Alex Krizhevsky, Ilya Sutskever y Geoffrey Hinton, redujo el error a cerca de una de cada seis. La diferencia con el segundo lugar fue tan grande que, en pocos años, prácticamente todos los investigadores de visión por computadora se pasaron a las redes neuronales.
 
@@ -391,6 +411,8 @@
 
     Entre 1971 y 1973, el gobierno de Chile impulsó junto al científico británico Stafford Beer el proyecto *Cybersyn*. Su objetivo era ayudar a gestionar las empresas estatales del país en tiempo real, algo muy ambicioso para una época en que Chile tenía apenas unas pocas computadoras.
 
+    #figure(image("imagenes/19-cybersyn.jpg", width: 100%), caption: [La sala de operaciones de Cybersyn, Chile (1971-1973).])
+
     El sistema funcionaba así: cada día, las fábricas enviaban datos de producción, como cantidades producidas o ausencias de trabajadores, mediante máquinas de télex (una especie de máquina de escribir conectada a la red telefónica). Esos datos llegaban a una computadora central, donde un programa buscaba cambios inusuales y generaba alertas. Las decisiones se discutían en una «sala de operaciones» con un diseño futurista, sillas con botones y pantallas con gráficos.
 
     Cybersyn no era inteligencia artificial en el sentido actual, y quedó inconcluso tras el golpe de Estado de 1973. Pero fue uno de los primeros intentos en el mundo de usar datos en tiempo real y computadoras para apoyar decisiones a escala nacional, una idea que hoy está en el centro de la IA aplicada a la gestión.
@@ -415,6 +437,8 @@
 
     Bolivia aún no cuenta con una estrategia nacional de inteligencia artificial ni con una ley específica sobre el tema, y la inversión en investigación es baja comparada con la de los países líderes de la región. Sin embargo, el país sí ha dado pasos en gobierno digital, por ejemplo con la creación en 2015 de la Agencia de Gobierno Electrónico y Tecnologías de Información y Comunicación (AGETIC), encargada de impulsar la digitalización del Estado.
 
+    #figure(image("imagenes/05-bolivia-latam.jpg", width: 100%), caption: [La IA también se piensa desde Bolivia.])
+
     Aunque a veces no lo notemos, la IA ya está presente en el día a día de los bolivianos:
 
     - En los *bancos*, los sistemas que detectan movimientos sospechosos en una tarjeta para prevenir fraudes.
@@ -434,6 +458,8 @@
 
     Hay un campo donde Bolivia tiene algo único que aportar: *sus idiomas*. La Constitución Política del Estado reconoce como oficiales, además del castellano, 36 idiomas de las naciones y pueblos indígena originario campesinos, entre ellos el aymara, el quechua y el guaraní, hablados por millones de personas.
 
+    #figure(image("imagenes/06-lenguas-originarias.jpg", width: 100%), caption: [Las lenguas originarias en la era de los datos.])
+
     Como veremos a lo largo del libro, una IA aprende de los datos con que se la entrena. La mayoría de los modelos casi no conocen estas lenguas porque existen muy pocos textos digitales en ellas: pocos libros digitalizados, pocas páginas web, pocas grabaciones transcritas. A esto se le llama ser una *lengua de pocos recursos* para la IA, y no tiene nada que ver con la riqueza del idioma, sino con la cantidad de datos disponibles en formato digital.
 
     Hay avances. En 2022, Google Translate incorporó el aymara, el quechua y el guaraní. Desde 2021, la iniciativa académica AmericasNLP organiza competencias internacionales para mejorar la traducción automática de lenguas indígenas americanas, incluidas varias que se hablan en Bolivia. Pero queda muchísimo por hacer, y aquí el talento boliviano puede marcar la diferencia: recopilar textos y grabaciones, crear diccionarios digitales, etiquetar datos con hablantes nativos y entrenar modelos propios. Es una forma concreta en que la IA puede ayudar a preservar y fortalecer nuestra cultura.
@@ -444,6 +470,8 @@
 
     #cap1-qr(bytes(```svg <svg xmlns="http://www.w3.org/2000/svg" width="450" height="450" class="segno" xmlns:c2pa="http://c2pa.org/manifest"><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmMWY0M2JkZi1kZWY2LTQ4NDEtYmJkNi1mNWFmNjg1NWVlMGEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPwkG+d2OvU46uphY2smtJsAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo3YWU1ZWMzNi1lYzFkLTQ4NzgtYmRhZC0xYTljNGFiNzUxOGVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoFI9hTvIapLCoitSj+wPIggAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggbQnavLBL4CaADg/NQ+zA8OTmJyDkfjuXSKH3qprdP36kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaIpzkw5sBZx6AB6gD55Lyw4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRNAAAAAAAAAAAAAAAAAGRoYXNoWCDpDNLRpyIUVLl/dE8iTJEznZ3Tz2EUHZHQiwRZjfQ/dWRuYW1lbmp1bWJmIG1hbmlmZXN0amV4Y2x1c2lvbnOBomVzdGFydBi1Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmYxZjQzYmRmLWRlZjYtNDg0MS1iYmQ2LWY1YWY2ODU1ZWUwYS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmIyNTZmYTg1LWZmNmUtNDAxMS05NDRkLTliNzI5OTg4ODkyNHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBtCdq8sEvgJoAOD81D7MDw5OYnIOR+O5dIofeqmt0/fqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggRXKRF6C4thhDHBvgut1g6UEePEDE3VhC1wtlVUjHHHaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg1xc8TF0IPiSGnc1Tqdjchns5xzeE4gKhXmAg/fncgKh0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQC4Axj2J3XBY+1DZeVOJLAUNVFyR4ku00v/9CpHbPkTNlYmiwhdae2GQ8iwxDLzwmmIi7P3O/XBWLyI8TsHtzXg=</c2pa:manifest></metadata><path transform="scale(10)" class="qrline" stroke="#0a2540" d="M4 4.5h7m4 0h1m1 0h2m2 0h2m2 0h3m2 0h3m1 0h7m-37 1h1m5 0h1m2 0h4m6 0h2m4 0h1m2 0h1m1 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m1 0h3m1 0h1m3 0h2m3 0h3m2 0h1m3 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m2 0h1m3 0h4m1 0h2m3 0h1m1 0h4m1 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m2 0h1m2 0h2m1 0h4m1 0h2m1 0h3m2 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m1 0h2m3 0h1m1 0h2m1 0h1m2 0h1m2 0h2m2 0h1m1 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-27 1h1m2 0h2m1 0h2m2 0h3m3 0h1m-26 1h1m2 0h1m1 0h1m1 0h1m1 0h1m4 0h1m3 0h1m1 0h1m2 0h1m2 0h1m1 0h1m1 0h2m1 0h1m-35 1h1m3 0h1m2 0h1m2 0h1m3 0h1m1 0h2m1 0h1m1 0h1m1 0h1m2 0h4m1 0h3m-33 1h1m1 0h1m1 0h3m2 0h3m2 0h1m2 0h1m1 0h1m2 0h7m1 0h2m1 0h2m-34 1h1m2 0h1m1 0h1m1 0h2m1 0h2m2 0h3m2 0h1m1 0h2m1 0h2m1 0h1m4 0h1m1 0h1m-37 1h2m3 0h4m1 0h1m1 0h2m1 0h3m2 0h3m4 0h1m1 0h3m1 0h3m-35 1h1m1 0h1m1 0h1m2 0h1m1 0h1m2 0h1m1 0h1m1 0h2m1 0h1m2 0h1m2 0h2m1 0h1m2 0h1m1 0h1m-29 1h2m1 0h1m2 0h3m4 0h1m2 0h3m2 0h1m1 0h1m1 0h1m1 0h2m-35 1h3m1 0h1m2 0h1m1 0h1m3 0h1m1 0h2m2 0h1m1 0h1m1 0h2m1 0h1m1 0h4m2 0h3m-36 1h4m1 0h2m2 0h2m3 0h1m1 0h3m1 0h1m2 0h1m5 0h1m2 0h3m-34 1h1m4 0h5m2 0h1m2 0h1m5 0h1m3 0h3m1 0h4m-35 1h4m2 0h1m3 0h1m2 0h1m2 0h1m1 0h1m2 0h8m2 0h2m-33 1h2m1 0h1m3 0h6m1 0h1m1 0h1m1 0h7m4 0h1m1 0h2m1 0h1m1 0h1m-36 1h3m1 0h2m1 0h4m1 0h1m1 0h1m3 0h1m1 0h2m4 0h1m1 0h2m2 0h2m-33 1h2m4 0h3m2 0h1m2 0h1m1 0h2m1 0h1m1 0h1m2 0h2m4 0h3m-35 1h1m1 0h1m3 0h3m2 0h1m1 0h1m1 0h5m3 0h7m-30 1h1m1 0h4m2 0h2m2 0h2m1 0h1m4 0h5m3 0h1m2 0h1m2 0h2m-34 1h1m1 0h1m1 0h1m2 0h1m2 0h2m2 0h1m1 0h2m1 0h2m4 0h1m2 0h2m1 0h3m-36 1h1m3 0h1m4 0h1m1 0h1m1 0h4m1 0h4m1 0h1m1 0h4m3 0h1m-31 1h1m1 0h1m1 0h4m4 0h3m2 0h2m2 0h1m3 0h1m1 0h1m1 0h2m-31 1h4m5 0h1m1 0h3m2 0h1m2 0h3m2 0h1m3 0h5m-35 1h5m1 0h1m1 0h2m1 0h2m1 0h2m1 0h2m1 0h5m2 0h6m1 0h1m-27 1h1m2 0h2m3 0h1m1 0h4m1 0h1m1 0h4m3 0h2m-34 1h7m2 0h2m4 0h1m2 0h2m3 0h1m2 0h1m1 0h1m1 0h1m1 0h3m-35 1h1m5 0h1m4 0h1m1 0h4m4 0h1m1 0h2m3 0h1m3 0h1m1 0h1m-35 1h1m1 0h3m1 0h1m1 0h1m1 0h5m3 0h1m1 0h1m2 0h1m4 0h7m1 0h1m-37 1h1m1 0h3m1 0h1m2 0h3m3 0h2m2 0h2m2 0h1m1 0h3m2 0h2m2 0h2m-36 1h1m1 0h3m1 0h1m2 0h1m4 0h1m1 0h3m2 0h4m1 0h1m1 0h1m1 0h2m1 0h1m1 0h1m-36 1h1m5 0h1m1 0h1m6 0h4m2 0h1m2 0h1m1 0h2m4 0h1m1 0h2m-36 1h7m3 0h1m1 0h4m3 0h4m6 0h1m1 0h2m1 0h3"/></svg>```.text), "alexpanozo27.github.io/redes-neuronales/c1/lenguas")[Laboratorio 1.3: traduce frases al aymara, quechua o guaraní con un traductor automático y compáralas con la versión de un hablante.]
   ]
+
+  #figure(image("imagenes/30-mirando-futuro.jpg", width: 85%), caption: [La historia de la IA también se escribe desde aquí.])
 
   #pagebreak(weak: true)
   = 2. Las caras de la Inteligencia Artificial
@@ -477,6 +505,8 @@
     === IA fuerte o general
 
     La *IA fuerte* es una idea distinta y, por ahora, hipotética. Se refiere a una máquina que no solo se comporte de forma inteligente, sino que realmente _entienda_ lo que hace, tenga una mente y, quizá, conciencia, igual que una persona.
+
+    #figure(image("imagenes/07-habitacion-china.jpg", width: 100%), caption: [La habitación china: seguir reglas no es entender.])
 
     El término lo popularizó el filósofo estadounidense John Searle en 1980, con un famoso experimento mental llamado *la habitación china*. Vale la pena explicarlo paso a paso:
 
@@ -550,6 +580,8 @@
 
     La *IA conexionista* toma el camino opuesto. En lugar de escribir reglas, construye una red de muchas unidades simples conectadas entre sí, inspiradas en las neuronas del cerebro, y le muestra miles de ejemplos. La red ajusta la fuerza de sus conexiones (sus *pesos*) hasta que aprende sola a distinguir lo que se le pide. Se llama «conexionista» porque el conocimiento no está escrito en ningún lugar concreto: está repartido en las *conexiones* de la red.
 
+    #figure(image("imagenes/08-es-un-gato.jpg", width: 100%), caption: [Reglas contra ejemplos: ¿es un gato?])
+
     Siguiendo con el gato: no le decimos a la red qué es un bigote ni qué es una oreja. Le mostramos miles de fotos marcadas como «gato» o «no gato», y la red descubre por sí misma qué patrones las diferencian. Curiosamente, cuando los investigadores analizan redes ya entrenadas, encuentran que las primeras capas aprenden a detectar cosas simples, como bordes y manchas de color; las capas intermedias combinan esas piezas en formas, como ojos u orejas; y las últimas reconocen el objeto completo. Nadie se lo enseñó: lo descubrió a partir de los ejemplos.
 
     Es parecido a cómo aprende un niño. Nadie le da a un niño de dos años una definición de «gato»; ve muchos gatos, alguien le dice «mira, un gato», y con el tiempo aprende a reconocerlos, incluso razas que nunca había visto.
@@ -600,6 +632,8 @@
     === De reconocer a crear
 
     Durante la mayor parte de su historia, la IA se dedicó a *reconocer y clasificar*: ¿esta foto tiene un gato?, ¿este correo es spam?, ¿esta transacción es fraude?, ¿esta radiografía muestra neumonía? A este tipo de IA se le llama _discriminativa_, porque aprende a distinguir (discriminar) entre categorías. Su respuesta es siempre una etiqueta o un número.
+
+    #figure(image("imagenes/20-ia-generativa.jpg", width: 100%), caption: [De clasificar a crear.])
 
     La *IA generativa* da un paso más: en lugar de decir qué hay en una imagen, *crea* una imagen nueva; en lugar de clasificar un texto, *escribe* uno. Aprende los patrones de millones de ejemplos y luego produce contenido original que sigue esos patrones: texto, imágenes, música, voz, video o incluso código de programación.
 
@@ -665,6 +699,8 @@
 
     La IA generativa ya ayuda a escribir, programar, diseñar, traducir, estudiar e investigar. Puede explicar un tema de diez maneras distintas hasta que lo entiendas, ayudarte a encontrar un error en tu código o crear ilustraciones para una presentación. Pero también trae desafíos nuevos:
 
+    #figure(image("imagenes/21-riesgos-generativa.jpg", width: 100%), caption: [¿Real o falso? El reto de los deepfakes.])
+
     - *Alucinaciones:* el modelo puede inventar datos, citas o referencias bibliográficas con total seguridad. Se llaman así porque el modelo «ve» algo que no existe.
     - *Desinformación y deepfakes:* es posible crear audios, fotos y videos falsos muy convincentes de personas reales, por ejemplo de un político diciendo algo que nunca dijo.
     - *Derechos de autor:* se debate si es justo entrenar modelos con obras de artistas y escritores sin su permiso y sin pagarles.
@@ -683,6 +719,8 @@
 
   #columns(2, gutter: 1.5em)[
     Pocas tecnologías han generado tantas ideas equivocadas como la inteligencia artificial. Algunas vienen del cine, donde las máquinas suelen ser robots conscientes; otras de la publicidad, que llama «inteligente» a casi cualquier producto; y otras del simple desconocimiento. Con lo que ya aprendimos en este capítulo, podemos separar lo que es mito de lo que es realidad.
+
+  #figure(image("imagenes/22-mito-realidad.jpg", width: 100%), caption: [La sombra suele ser más grande que la máquina.])
 
 
     #cap1-mito[«La IA piensa y siente como un ser humano.»][
