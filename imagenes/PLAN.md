@@ -3,6 +3,12 @@
 Estilo común: ilustración editorial plana,
 azul marino #0A2540, azul #3B82F6, naranja #F59E0B y crema, sin texto dentro.
 
+## Criterio (59 imágenes en todo el libro)
+1. **Cada tema (1 a 17) abre con una ilustración**: el lector reconoce que empieza un tema nuevo.
+2. **Dentro del tema, solo donde hay una historia o una escena** (personas, casos reales, Bolivia).
+3. **Donde hay cuentas o código, diagrama y no ilustración.**
+4. Mismo estilo y colores en todas, pie de una línea que dice qué mirar.
+
 ## Reglas para armar las secciones
 1. **Una imagen por subtema grande, no por párrafo.** Máximo 1 cada 2–3 páginas para que el texto respire.
 2. **La imagen va justo después del primer párrafo del subtítulo** (=== ...) que ilustra, nunca antes del título.
