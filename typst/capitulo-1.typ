@@ -39,6 +39,8 @@
       #text(font: "Linux Biolinum", size: 30pt, weight: "bold", fill: rgb("#0A2540"))[El Mundo de los Datos \ y la Inteligencia Artificial]
       #v(1.5em)
       #line(length: 20%, stroke: 2pt + rgb("#1D4ED8"))
+      #v(2em)
+      #image("imagenes/01-portada-cap1.jpg", height: 45%)
     ]
   ]
 
@@ -141,6 +143,8 @@
 
     Para que ese sueño se volviera técnica hicieron falta tres piezas, que llegaron a lo largo de casi cien años.
 
+    #figure(image("imagenes/13-logica-booleana.jpg", width: 100%), caption: [De la lógica de Boole a los chips de hoy.])
+
     *Primera pieza: la lógica convertida en matemática.* En 1854, el matemático inglés George Boole publicó _Las leyes del pensamiento_, donde mostró que las ideas de «verdadero» y «falso» pueden manejarse con operaciones tan simples como la suma y la multiplicación. Por ejemplo, la frase «llueve Y hace frío» solo es verdadera si las dos partes son verdaderas; la frase «llueve O hace frío» es verdadera si al menos una lo es. Boole representó lo verdadero con un 1 y lo falso con un 0, y con eso convirtió el razonamiento en cálculo.
 
     Esta «lógica booleana» parece un juego de papel, pero hoy está en cada chip de cada teléfono y computadora del mundo: todos los circuitos electrónicos trabajan con unos y ceros combinados mediante operaciones Y, O y NO.
@@ -160,6 +164,8 @@
     === La pregunta de Turing
 
     En 1950, Turing publicó un artículo titulado «Computing Machinery and Intelligence» («Maquinaria computacional e inteligencia») que comienza con una frase directa: «Propongo considerar la pregunta: ¿pueden pensar las máquinas?».
+
+    #figure(image("imagenes/03-turing.jpg", width: 100%), caption: [¿Persona o máquina? El juego de la imitación.])
 
     Turing sabía que la palabra «pensar» es muy difícil de definir: cada persona la entiende a su manera y la discusión podía no terminar nunca. Así que propuso cambiar la pregunta por un experimento concreto, que él llamó el _juego de la imitación_ y que hoy conocemos como *test de Turing*.
 
@@ -307,6 +313,8 @@
 
     Las promesas no se cumplieron. Los programas que funcionaban bien en ejemplos pequeños de laboratorio fracasaban ante problemas reales, que tienen millones de posibilidades. Las computadoras eran lentas y la memoria escasísima. Un ejemplo famoso fue la traducción automática: en plena Guerra Fría, Estados Unidos invirtió mucho dinero en traducir textos del ruso al inglés, pero los resultados eran tan pobres que en 1966 un informe oficial (el informe ALPAC) recomendó dejar de financiarla.
 
+    #figure(image("imagenes/04-inviernos-ia.jpg", width: 100%), caption: [Los inviernos de la IA: el frío antes del brote.])
+
     En 1973, el informe Lighthill, encargado por el gobierno británico, concluyó que la IA no había cumplido sus grandes objetivos. El financiamiento se redujo drásticamente en Reino Unido y en Estados Unidos, y la IA entró en su primer invierno.
 
     === El auge de los sistemas expertos (1980-1987)
@@ -415,6 +423,8 @@
 
     Bolivia aún no cuenta con una estrategia nacional de inteligencia artificial ni con una ley específica sobre el tema, y la inversión en investigación es baja comparada con la de los países líderes de la región. Sin embargo, el país sí ha dado pasos en gobierno digital, por ejemplo con la creación en 2015 de la Agencia de Gobierno Electrónico y Tecnologías de Información y Comunicación (AGETIC), encargada de impulsar la digitalización del Estado.
 
+    #figure(image("imagenes/05-bolivia-latam.jpg", width: 100%), caption: [La IA también se piensa desde Bolivia.])
+
     Aunque a veces no lo notemos, la IA ya está presente en el día a día de los bolivianos:
 
     - En los *bancos*, los sistemas que detectan movimientos sospechosos en una tarjeta para prevenir fraudes.
@@ -433,6 +443,8 @@
     === Nuestros idiomas, un desafío y una oportunidad
 
     Hay un campo donde Bolivia tiene algo único que aportar: *sus idiomas*. La Constitución Política del Estado reconoce como oficiales, además del castellano, 36 idiomas de las naciones y pueblos indígena originario campesinos, entre ellos el aymara, el quechua y el guaraní, hablados por millones de personas.
+
+    #figure(image("imagenes/06-lenguas-originarias.jpg", width: 100%), caption: [Las lenguas originarias en la era de los datos.])
 
     Como veremos a lo largo del libro, una IA aprende de los datos con que se la entrena. La mayoría de los modelos casi no conocen estas lenguas porque existen muy pocos textos digitales en ellas: pocos libros digitalizados, pocas páginas web, pocas grabaciones transcritas. A esto se le llama ser una *lengua de pocos recursos* para la IA, y no tiene nada que ver con la riqueza del idioma, sino con la cantidad de datos disponibles en formato digital.
 
@@ -477,6 +489,8 @@
     === IA fuerte o general
 
     La *IA fuerte* es una idea distinta y, por ahora, hipotética. Se refiere a una máquina que no solo se comporte de forma inteligente, sino que realmente _entienda_ lo que hace, tenga una mente y, quizá, conciencia, igual que una persona.
+
+    #figure(image("imagenes/07-habitacion-china.jpg", width: 100%), caption: [La habitación china: seguir reglas no es entender.])
 
     El término lo popularizó el filósofo estadounidense John Searle en 1980, con un famoso experimento mental llamado *la habitación china*. Vale la pena explicarlo paso a paso:
 

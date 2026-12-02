@@ -18,6 +18,8 @@
     #text(size: 38pt, weight: "bold", fill: white)[Redes Neuronales: \ la anatomía de una \ máquina que aprende]
     #v(3em)
     #line(length: 20%, stroke: 4pt + azul-acento)
+    #v(2em)
+    #image("imagenes/02-portada-cap2.jpg", height: 45%)
   ]
 ]
 
@@ -39,6 +41,8 @@ Empezamos por lo más pequeño: una sola neurona artificial. Es una pieza tan se
 === La célula que inspiró todo
 
 Dentro de tu cabeza hay alrededor de 86 000 millones de neuronas (Azevedo et al., 2009). Ninguna de ellas, por sí sola, sabe lo que es un perro, recuerda tu cumpleaños o entiende esta frase. Cada neurona hace algo mucho más modesto: recibe señales, las junta y decide si pasa o no un mensaje a sus vecinas. Lo que llamamos pensar aparece cuando miles de millones de estas decisiones pequeñas ocurren a la vez y conectadas entre sí.
+
+#figure(image("imagenes/09-neurona-biologica.jpg", width: 100%), caption: [La neurona: dendritas, soma y axón.])
 
 Esa observación es la semilla de las redes neuronales artificiales. Si la inteligencia del cerebro no está en una pieza especial, sino en la forma en que muchas piezas simples se conectan, quizá podamos construir algo parecido con piezas igual de simples hechas de números. Antes de ver cómo se hizo, conviene mirar con un poco más de detalle la pieza original.
 
@@ -425,6 +429,8 @@ Así funcionan muchos sistemas de detección de intrusos, que vigilan el tráfic
 === Operación de servidores y centros de datos
 
 Un servidor genera miles de líneas de registro (los llamados _logs_) y cientos de métricas por minuto: uso de memoria, tiempo de respuesta, cantidad de peticiones. Nadie puede leerlo todo. Las redes neuronales pueden aprender el patrón normal de esos registros y señalar los momentos raros. Un trabajo conocido, DeepLog, entrenó una red con los registros de sistemas en buen estado y logró detectar fallas y ataques como desviaciones de ese patrón (Du et al., 2017).
+
+#figure(image("imagenes/11-sala-servidores.jpg", width: 100%), caption: [Detectar el pico antes de la caída.])
 
 Otra aplicación es predecir la carga: cuántos usuarios entrarán a un sistema a cierta hora, para encender más servidores antes de que se saturen. Y en los grandes centros de datos, donde enfriar las máquinas cuesta mucha energía, DeepMind informó que un sistema basado en redes neuronales redujo en un 40 % la energía usada para enfriar los centros de datos de Google (Evans y Gao, 2016).
 
