@@ -341,6 +341,8 @@ Con el entrenamiento terminado, se usa el grupo de prueba, las fotos que la red 
 
 Un modelo que solo funciona en la computadora del laboratorio no ayuda a nadie. Desplegar es ponerlo a trabajar en el mundo real: guardarlo, convertirlo a un formato liviano, integrarlo en la aplicación de la cooperativa y probar que responde bien y rápido en los celulares de los productores. Estas tareas son el tema de la sección 15.
 
+#figure(image("imagenes/10-tizon-papa.jpg", width: 100%), caption: [La red, en el celular del agricultor.])
+
 === Fase 8. Monitorear
 
 El trabajo no termina con la entrega. El mundo cambia y el modelo puede quedarse atrás. Un año después aparece una variedad nueva de papa con hojas de otro color y los aciertos bajan. Si nadie vigila, la aplicación seguirá dando respuestas con aparente seguridad, pero cada vez más equivocadas. Monitorear significa medir el desempeño en uso, detectar esos cambios y volver a entrenar cuando haga falta (sección 16).

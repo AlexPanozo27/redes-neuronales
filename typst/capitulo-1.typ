@@ -133,6 +133,8 @@
 
     Mucho antes de que existieran las computadoras, las personas ya imaginaban máquinas capaces de pensar. En la mitología griega, el dios herrero Hefesto fabricaba sirvientes de metal que se movían solos, y el gigante de bronce Talos vigilaba la isla de Creta. Durante siglos, artesanos de distintas culturas construyeron _autómatas_: muñecos mecánicos que escribían, tocaban instrumentos o parecían jugar ajedrez. Eran mecanismos de relojería muy ingeniosos, pero no decidían nada por sí mismos: repetían siempre los mismos movimientos.
 
+    #figure(image("imagenes/12-sueno-antiguo.jpg", width: 100%), caption: [El sueño de máquinas que piensan es milenario: de Talos a los autómatas.])
+
     El salto importante no vino de los mecanismos, sino de una pregunta filosófica: *¿se puede reducir el razonamiento a reglas?*
 
     En el siglo XIII, el filósofo mallorquín Ramon Llull diseñó un sistema de discos de papel giratorios, cada uno con conceptos escritos en el borde. Al girarlos se formaban combinaciones de ideas, y Llull creía que así podía llegarse a verdades nuevas de forma casi mecánica. En el siglo XVII, el matemático alemán Gottfried Leibniz fue más lejos: soñaba con un «lenguaje universal» del pensamiento y un «cálculo del razonamiento» tan preciso que, ante un desacuerdo, dos personas pudieran sentarse frente a frente y decir simplemente: «calculemos».
@@ -226,6 +228,8 @@
 
     A mediados de los años 50 ya existían las primeras computadoras electrónicas, enormes máquinas que ocupaban habitaciones enteras. Un grupo de jóvenes investigadores pensó que había llegado el momento de usarlas para algo más ambicioso que calcular.
 
+    #figure(image("imagenes/14-dartmouth-1956.jpg", width: 100%), caption: [El verano en que la IA recibió su nombre.])
+
     En 1955, John McCarthy, Marvin Minsky, Nathaniel Rochester y Claude Shannon redactaron una propuesta para organizar un taller de verano en el Dartmouth College, en Estados Unidos. En ella afirmaban que «cada aspecto del aprendizaje o cualquier otra característica de la inteligencia puede, en principio, describirse con tanta precisión que se puede construir una máquina que lo simule». Proponían estudiar cómo hacer que las máquinas usen el lenguaje, formen conceptos, resuelvan problemas «hasta ahora reservados a los humanos» y se mejoren a sí mismas.
 
     En ese documento apareció por primera vez la expresión *inteligencia artificial*, elegida por McCarthy. Por eso se considera a 1956, el año en que se realizó el taller, el año de nacimiento oficial de la disciplina, y a McCarthy, el padre de su nombre. Los organizadores eran tan optimistas que creían que un grupo de científicos podría lograr «un avance significativo» en esos problemas en un solo verano. Hoy sabemos que les llevaría décadas.
@@ -267,6 +271,8 @@
     === Los años del optimismo (1956-1974)
 
     Tras Dartmouth, los primeros resultados fueron tan llamativos que muchos creyeron que una máquina tan inteligente como un humano llegaría en una o dos décadas. Herbert Simon llegó a predecir en 1965 que en veinte años las máquinas podrían hacer «cualquier trabajo que pueda hacer un hombre».
+
+    #figure(image("imagenes/15-perceptron-1958.jpg", width: 100%), caption: [El perceptrón: la primera red que aprende.])
 
     *1958, el perceptrón: la primera red que aprende.* El psicólogo estadounidense Frank Rosenblatt tomó la neurona de McCulloch y Pitts y le añadió lo que le faltaba: la capacidad de aprender. Su idea fue dar a cada conexión un *peso*, es decir, un número que indica cuánta importancia tiene esa entrada. Una entrada con peso alto influye mucho en la decisión; una con peso bajo, poco.
 
@@ -350,6 +356,8 @@
 
     A partir de los años 90, la IA dejó de intentar imitar la mente humana en general y se concentró en problemas concretos, medibles, donde podía demostrar resultados. Los juegos fueron el escaparate perfecto.
 
+    #figure(image("imagenes/17-maquinas-campeones.jpg", width: 100%), caption: [Ajedrez y Go: los juegos como escaparate de la IA.])
+
     - *1997, Deep Blue.* La computadora de IBM derrotó al campeón mundial de ajedrez Garry Kasparov en una partida a seis juegos. Deep Blue no «entendía» el ajedrez como un humano: evaluaba alrededor de doscientos millones de posiciones por segundo usando reglas diseñadas por expertos. Lo veremos en detalle en la sección 3.1.
     - *2011, Watson.* Otro sistema de IBM ganó el concurso televisivo de preguntas _Jeopardy!_ frente a sus mejores campeones humanos, lo que exigía entender preguntas formuladas con juegos de palabras (sección 3.2).
     - *2016, AlphaGo.* El programa de la empresa DeepMind venció 4 a 1 a Lee Sedol, uno de los mejores jugadores del mundo de Go, un juego de tablero oriental con más posiciones posibles que átomos en el universo observable. Era imposible ganar revisando todas las jugadas, como hacía Deep Blue. AlphaGo usó redes neuronales que aprendieron, primero de partidas humanas y luego jugando millones de partidas contra sí mismo, a «intuir» qué jugadas eran prometedoras. En la segunda partida hizo una jugada, la famosa «jugada 37», que los comentaristas creyeron un error y que resultó brillante.
@@ -359,6 +367,8 @@
     === La revolución del aprendizaje profundo (2012-2017)
 
     En 2012 ocurrió el cambio que explica casi todo lo que vemos hoy. Existía una competencia anual llamada ImageNet, donde los programas debían reconocer a qué categoría (perro, auto, volcán, taza…) pertenecían más de un millón de fotografías divididas en mil categorías. Los mejores métodos de entonces se equivocaban en una de cada cuatro imágenes aproximadamente.
+
+    #figure(image("imagenes/18-imagenet-2012.jpg", width: 100%), caption: [Millones de fotos para aprender a ver.])
 
     Ese año, una red neuronal profunda llamada *AlexNet*, creada por Alex Krizhevsky, Ilya Sutskever y Geoffrey Hinton, redujo el error a cerca de una de cada seis. La diferencia con el segundo lugar fue tan grande que, en pocos años, prácticamente todos los investigadores de visión por computadora se pasaron a las redes neuronales.
 
@@ -615,6 +625,8 @@
 
     Durante la mayor parte de su historia, la IA se dedicó a *reconocer y clasificar*: ¿esta foto tiene un gato?, ¿este correo es spam?, ¿esta transacción es fraude?, ¿esta radiografía muestra neumonía? A este tipo de IA se le llama _discriminativa_, porque aprende a distinguir (discriminar) entre categorías. Su respuesta es siempre una etiqueta o un número.
 
+    #figure(image("imagenes/20-ia-generativa.jpg", width: 100%), caption: [De clasificar a crear.])
+
     La *IA generativa* da un paso más: en lugar de decir qué hay en una imagen, *crea* una imagen nueva; en lugar de clasificar un texto, *escribe* uno. Aprende los patrones de millones de ejemplos y luego produce contenido original que sigue esos patrones: texto, imágenes, música, voz, video o incluso código de programación.
 
     Una forma sencilla de verlo:
@@ -697,6 +709,8 @@
 
   #columns(2, gutter: 1.5em)[
     Pocas tecnologías han generado tantas ideas equivocadas como la inteligencia artificial. Algunas vienen del cine, donde las máquinas suelen ser robots conscientes; otras de la publicidad, que llama «inteligente» a casi cualquier producto; y otras del simple desconocimiento. Con lo que ya aprendimos en este capítulo, podemos separar lo que es mito de lo que es realidad.
+
+  #figure(image("imagenes/22-mito-realidad.jpg", width: 100%), caption: [La sombra suele ser más grande que la máquina.])
 
 
     #cap1-mito[«La IA piensa y siente como un ser humano.»][
